@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=.8" />
-  <title>King mains unite</title>
+  <title>Ho ho ho!</title>
   <meta name="robots" content="noindex" />
   <link rel="stylesheet" href="/style.css?v=2" />
   <style>
@@ -24,20 +24,49 @@
       background-color: black;
       padding: 0.3em 0.5em;
     }
+    .music-btn {
+      width: fit-content;
+      margin: 20px auto 0;
+      padding: 6px 14px;
+      font-size: 13px;
+    }
   </style>
 </head>
 <body>
   <div class="content">
-    <h2>Minecraft</h2>
+    <h2>Andrew's Christmas Minecraft Server</h2>
 
     <p>
-      Hello!!! It's pretty much vanilla with a few 
+      I'm excited to announce the Christmas Minecraft server is up! Invite whoever you want.
+
+      IP: 68.117.155.142
+      Version: 26.3
+
+      It's mostly vanilla, with custom worldgen and Distant Horizons. Only 2 "rules", don't blow up anybody's house and don't jump people. It's Christmas, be nice.
+
+      The modpack below is optional, but highly recommended. It's a Modrinth pack with some performance improvements and Distant Horizons.
     </p>
 
     <div class="button-container grid2">
-      <a href="AndrewChristmas 1.0.0.mrpack" class="creator-button fill" download>↓ Yes I'll play!!!!!!!!</a>
-      <a class="creator-button fill" href="/">← NO</a>
+      <a href="AndrewChristmas 1.0.0.mrpack" class="creator-button fill" download>↓ Modpack download</a>
+      <a class="creator-button fill" href="/">← Home</a>
     </div>
+
+    <button id="music-btn" class="creator-button music-btn" type="button">♪ Festive music</button>
+    <audio id="music" src="HolidayStudio.flac" loop preload="none"></audio>
   </div>
+  <script>
+    const btn = document.getElementById("music-btn");
+    const music = document.getElementById("music");
+    btn.addEventListener("click", () => {
+      if (music.paused) {
+        music.play();
+        btn.textContent = "❚❚ Silence the festivities";
+      } else {
+        music.pause();
+        btn.textContent = "♪ Resume festivities";
+      }
+    });
+  </script>
 </body>
 </html>
