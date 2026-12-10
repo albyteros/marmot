@@ -135,10 +135,10 @@
       {Data Engineer}{Auburn, AL}
       {Auburn University RFID Lab}{May 2026 -- Present}
       \resumeItemListStart
-        \resumeItem{Built and maintained production ETL pipelines in Python and Polars, extracting from BigQuery and loading into Azure SQL for enterprise retail clients}
-        \resumeItem{Developed BigQuery SQL for store-level RFID inventory analytics across multiple locations, supporting client-facing reporting}
-        \resumeItem{Built a UPC enrichment web application with Streamlit and Azure SQL, containerized with Docker, giving non-technical users self-service access to product data}
-        \resumeItem{Implemented Pandera-based data validation to catch schema and quality violations before load, reducing downstream pipeline failures}
+        \resumeItem{Own production ETL pipelines (Python, Polars) moving distribution-center RFID data from BigQuery to Azure SQL for an enterprise retail client, processing $\sim$2.4M reads/day}
+        \resumeItem{Built hourly per-reader health monitoring that flags silent RFID and barcode outages, surfaced in a Streamlit + Azure SQL dashboard with UPC/supplier lookups and supplier rankings}
+        \resumeItem{Built DC-to-store RFID traceability analytics across 2,600+ UPCs, pinpointing supplier tagging changes and tracing their effects through to store inventory}
+        \resumeItem{Reconciled fulfillment-center audit results against RFID reader logs, confirming 97\% read accuracy and flagging mislabeled cases and reader errors}
       \resumeItemListEnd
 
   \resumeSubHeadingListEnd
@@ -183,7 +183,7 @@
  \begin{itemize}[leftmargin=0.15in, label={}]
     \small{\item{
      \textbf{Languages}{: Java, Python, SQL, C++, HTML/CSS} \\
-     \textbf{Data \& Backend}{: Polars, BigQuery, Azure SQL, MySQL, Pandera, Streamlit, Flask} \\
+     \textbf{Data \& Backend}{: Polars, BigQuery, Azure SQL, MySQL, Streamlit, Flask} \\
      \textbf{Systems \& Infrastructure}{: Linux (Ubuntu Server), Docker, SSH, Bash, Git} \\
      \textbf{Tools \& Platforms}{: Godot Engine, Autodesk Fusion 360, ESP32 / Embedded Systems}
     }}
